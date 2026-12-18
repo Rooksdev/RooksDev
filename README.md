@@ -8,10 +8,11 @@ A few things I’ve worked on
 - C++ tensor library — I wrote the indexing logic that turns coordinates like {1, 2, 3} into a single position in memory. I also wrote tests for what happens when someone asks for a position that doesn’t exist.
 I’ve been playing guitar since 2014. One thing I’d love to build is a tuner, mostly because I’m curious how you get from a vibrating string to a note on a screen.
 
-If you'd like to reach me my Linkedin is https://www.linkedin.com/in/riley-brooks-a6a926439/
+[Connect with me on LinkedIn](https://www.linkedin.com/in/riley-brooks-a6a926439/)
 
-Projects currently under development
-- Guitar tuner application
-- Password cyphers
-- Shopping application
-- VoiceWrite application
+## What I'm planning to build
+
+- **Guitar Tuner** — Real-time audio frequency detection.
+- **Cryptography Playground** — Exploring classical ciphers and encoding.
+- **Rooks Market** — A full-stack grocery shopping application.
+- **VoiceWrite** — A speech-to-text dictation application.
